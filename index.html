@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShortCue — Themed Shorts Feed, Auto-Advance &amp; Category Channels</title>
+    <meta
+      name="description"
+      content="Watch themed YouTube Shorts by category with automatic advance, 5-minute break timer, favorites, Watch Later, and instant WhatsApp sharing. 100% client-side."
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://shortcue.bastelar.com/" />
+    <link rel="alternate" hreflang="x-default" href="https://shortcue.bastelar.com/" />
+    <link rel="alternate" hreflang="en" href="https://shortcue.bastelar.com/" />
+    <link rel="alternate" hreflang="es" href="https://shortcue.bastelar.com/?lang=es" />
+    <link rel="alternate" hreflang="fr" href="https://shortcue.bastelar.com/?lang=fr" />
+    <link rel="alternate" hreflang="de" href="https://shortcue.bastelar.com/?lang=de" />
+    <link rel="alternate" hreflang="pt" href="https://shortcue.bastelar.com/?lang=pt" />
+    <link rel="alternate" hreflang="ar" href="https://shortcue.bastelar.com/?lang=ar" />
+    <link rel="alternate" hreflang="hi" href="https://shortcue.bastelar.com/?lang=hi" />
+    <link rel="alternate" hreflang="ru" href="https://shortcue.bastelar.com/?lang=ru" />
+    <link rel="alternate" hreflang="zh" href="https://shortcue.bastelar.com/?lang=zh" />
+    <link rel="alternate" hreflang="ja" href="https://shortcue.bastelar.com/?lang=ja" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ShortCue" />
+    <meta property="og:url" content="https://shortcue.bastelar.com/" />
+    <meta property="og:title" content="ShortCue — Themed Shorts Feed, Auto-Advance &amp; Category Channels" />
+    <meta
+      property="og:description"
+      content="Watch themed YouTube Shorts by category with automatic advance, 5-minute break timer, favorites, Watch Later, and instant WhatsApp sharing."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ShortCue — Themed Shorts Feed, Auto-Advance &amp; Category Channels" />
+    <meta
+      name="twitter:description"
+      content="Watch themed YouTube Shorts by category with automatic advance, 5-minute break timer, favorites, Watch Later, and instant WhatsApp sharing."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4319665628083464" crossorigin="anonymous"></script>
+
+    <script id="shortcue-jsonld" type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "ShortCue — Themed Shorts Feed, Auto-Advance & Category Channels",
+            "url": "https://shortcue.bastelar.com/",
+            "applicationCategory": "MultimediaApplication",
+            "operatingSystem": "All",
+            "inLanguage": "en",
+            "description": "100% client-side themed YouTube Shorts player with auto-advance, 10 category channels, 5-minute break timer, local favorites, Watch Later, and WhatsApp sharing.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "HowTo",
+            "name": "How to watch themed YouTube Shorts by category with auto-advance",
+            "description": "Switch to a focused Shorts channel without algorithmic distractions using ShortCue.",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "name": "Select a category channel",
+                "text": "Pick one of the 10 curated channels such as Sports, Curiosities, Science & History, or Cooking & Food."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Keep Auto-Advance ON",
+                "text": "ShortCue listens to the official YouTube IFrame Player API and uses a deterministic durationSec timer fallback to trigger a 3-second countdown before the next Short."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Save or share exact Shorts",
+                "text": "Save favorites or Watch Later locally in your browser, export JSON backups, or share an exact Short and channel link via WhatsApp."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How does ShortCue auto-advance work without an algorithm?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "ShortCue plays one official YouTube embed at a time inside your chosen category channel, listening for playback end via the YouTube IFrame Player API with a deterministic durationSec fallback."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Why do some videos say open directly on YouTube?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Some creators or networks restrict third-party embedding in certain regions. ShortCue provides a direct Open on YouTube link and lets Auto-Advance skip cleanly."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#F4F7FB] text-slate-900 antialiased selection:bg-blue-100 selection:text-blue-900">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

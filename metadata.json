@@ -1,0 +1,6 @@
+{
+  "name": "ShortCue — Themed Shorts Feed, Auto-Advance & Category Channels",
+  "description": "100% client-side themed YouTube Shorts player with auto-advance, 10 curated category channels, 5-minute break mode, favorites, Watch Later, and instant WhatsApp sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
